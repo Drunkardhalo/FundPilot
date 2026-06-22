@@ -1,0 +1,49 @@
+{
+  "last_selected_funds": [
+    {
+      "fund_name": "财通集成电路产业股票A",
+      "fund_code": "021580",
+      "theme": "主题待确认",
+      "updated_at": "2026-06-18 16:26"
+    },
+    {
+      "fund_name": "广发纳斯达克100ETF联接（QDII）A",
+      "fund_code": "270042",
+      "theme": "主题待确认",
+      "updated_at": "2026-06-18 10:49"
+    },
+    {
+      "fund_name": "永赢高端装备智选混合C",
+      "fund_code": "015790",
+      "theme": "主题待确认",
+      "updated_at": "2026-06-18 10:44"
+    },
+    {
+      "fund_name": "财通集成电路产业股票A",
+      "fund_code": "006502",
+      "theme": "主题待确认",
+      "updated_at": "2026-06-18 10:34"
+    }
+  ],
+  "last_inputs": {
+    "fund_name": "财通集成电路产业股票A",
+    "fund_code": "021580",
+    "position": "1064.26",
+    "metrics": {
+      "nav": 9.9436,
+      "daily_return": 2.65,
+      "return_1m": 61.18,
+      "return_3m": 145.48,
+      "return_1y": 476.41,
+      "holding_profit": 64.26,
+      "holding_return": 6.426,
+      "latest_high": 9.9436,
+      "previous_high": 9.6869,
+      "latest_low": 6.2402,
+      "previous_low": 6.291,
+      "ma_deviation": 42.18,
+      "acceleration": 18.0,
+      "theme_heat": 100
+    }
+  }
+}

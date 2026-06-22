@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: fundpilot-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash start_api.sh
+    envVars:
+      - key: FUNDPILOT_DB_PATH
+        value: /opt/render/project/src/data/fundpilot.db
+      - key: FUNDPILOT_MARKET_ALLOW_MOCK
+        value: "true"
+      - key: FUNDPILOT_LLM_ENABLED
+        value: "false"
+      - key: FUNDPILOT_LLM_PROVIDER
+        value: mock
+    disk:
+      name: fundpilot-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+
+  - type: web
+    name: fundpilot-web
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash start.sh
+    envVars:
+      - key: FUNDPILOT_API_URL
+        value: https://fundpilot-api.onrender.com

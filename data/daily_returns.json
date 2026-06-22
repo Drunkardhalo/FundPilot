@@ -1,0 +1,19 @@
+[
+  {
+    "date": "2026-06-17",
+    "total_amount": 3450.65,
+    "daily_profit": 77.07,
+    "daily_profit_rate": 2.28,
+    "notes": "",
+    "snapshot_funds": [
+      {
+        "fund_code": "006502",
+        "fund_name": "财通集成电路产业股票A",
+        "amount": 1064.26,
+        "daily_change": 2.65,
+        "profit": 64.26,
+        "profit_rate": 6.43
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "amount_range": "1000以下",
+  "horizon": "短线：1个月内",
+  "max_drawdown": "5%",
+  "risk_preference": "稳健",
+  "preferred_tracks": [],
+  "auto_invest": "是",
+  "profile_card": {
+    "risk_level": "低-中",
+    "investment_type": "稳健型",
+    "portfolio_direction": "宽基 + 债券 + 红利",
+    "notes": [
+      "回撤容忍度较低，需优先控制高波动主题占比。",
+      "短线周期更容易受情绪影响，适合先设观察线。"
+    ]
+  }
+}
